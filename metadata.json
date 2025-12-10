@@ -1,0 +1,8 @@
+{
+  "name": "Emoti-Sense",
+  "description": "A real-time contextual body language translator leveraging Gemini 3 Pro to fuse visual and auditory cues for enhanced accessibility.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
